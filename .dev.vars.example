@@ -1,0 +1,8 @@
+# 复制此文件为 .dev.vars 并填写实际值
+# 此文件不应提交到 git
+
+# x.com API Bearer Token
+TWITTER_BEARER_TOKEN=your_twitter_bearer_token_here
+
+# DeepSeek API Key
+DEEPSEEK_API_KEY=your_deepseek_api_key_here
